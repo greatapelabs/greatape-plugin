@@ -56,12 +56,23 @@ Install GreatApe from the plugin list and sign in when asked.
 
 ## Tools
 
+The server has 18 tools.
+
 | Tool | What it does |
 |---|---|
 | `get_account` | Who you're signed in as, and in which organization |
-| `list_employees`, `get_employee` | Your organization's employees, and one in detail |
+| `list_employees` | Your organization's employees; in Claude and ChatGPT it also shows them as cards |
+| `get_employee` | One employee in detail: owner, timezone, channels, connected apps, apps to fix, recent tasks, heartbeat |
+| `show_dashboard` | Show an employee's dashboard in the chat: what needs you, this week's work, and tabs for tasks, routines, check-ins, workflow runs and approvals |
+| `create_employee` | Hire a new employee; you become its owner |
 | `update_employee` | Change an employee's name, description or timezone |
+| `read_employee_config` | Read an employee's config files (`IDENTITY.md`, `COMPANY.md`, `SOUL.md`, `GOALS.md` and the rest) |
+| `upload_files` | Stage text files for an employee, to send with `create_task` or `message_task` |
 | `create_task` | Give an employee a task with a brief |
 | `list_tasks`, `get_task` | An employee's tasks, and one task's progress and results |
 | `message_task` | Answer a task's question or add to it |
 | `cancel_task` | Stop a task for good |
+| `schedule` | An employee's routines: create, list, get, update, pause, resume or cancel one |
+| `set_heartbeat` | Change an employee's heartbeat (its regular check-ins): on or off, how often, active hours |
+| `list_approvals`, `decide_approval` | Requests an employee is waiting on because a rule says to ask first, and approving or denying one |
+| `workflow_runs` | An employee's workflow runs: the list, one run's status, or its logs |
